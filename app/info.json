@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 14 Pro",
+    "color": "Deep Purple",
+    "price": 42900,
+    "stock": 5,
+    "imageUrl": "http://nindam.sytes.net/std6630202058/Inventory/img/iphone14pro.png"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 13",
+    "color": "Midnight",
+    "price": 25900,
+    "stock": 10,
+    "imageUrl": "http://nindam.sytes.net/std6630202058/Inventory/img/iphone13.png"
+  },
+  {
+    "id": 3,
+    "name": "iPhone 15",
+    "color": "Blue",
+    "price": 29900,
+    "stock": 8,
+    "imageUrl": "http://nindam.sytes.net/std6630202058/Inventory/img/iphone15.png"
+  }
+]
